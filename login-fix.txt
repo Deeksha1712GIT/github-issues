@@ -1,2 +1,2 @@
-Login issue investigation completed.
-Authentication fix applied.
+Login issue investigation completed
+Authentication fix applied
